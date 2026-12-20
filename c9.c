@@ -90,7 +90,8 @@ static uint32_t
 r32(uint8_t **p)
 {
 	*p += 4;
-	return (*p)[-4]<<0 | (*p)[-3]<<8 | (*p)[-2]<<16 | (*p)[-1]<<24;
+	return (uint32_t)(*p)[-4]<<0 | (uint32_t)(*p)[-3]<<8 |
+		(uint32_t)(*p)[-2]<<16 | (uint32_t)(*p)[-1]<<24;
 }
 
 static uint64_t
