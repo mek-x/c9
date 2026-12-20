@@ -911,7 +911,7 @@ C9error
 s9stat(C9ctx *c, C9tag tag, const C9stat *s)
 {
 	uint32_t nlen = safestrlen(s->name), ulen = safestrlen(s->uid);
-	uint32_t glen = safestrlen(s->gid), mulen = safestrlen(s->name);
+	uint32_t glen = safestrlen(s->gid), mulen = safestrlen(s->muid);
 	uint32_t statsz = 2+4+13+4+4+4+8+2+nlen+2+ulen+2+glen+2+mulen;
 	uint8_t *b;
 	C9error err;
